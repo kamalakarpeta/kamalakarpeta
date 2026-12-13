@@ -12,7 +12,7 @@ Terraform-driven CI/CD, and keyless cross-cloud access between AWS S3 and Micros
 - 🏗️ **Currently:** Assistant Director, Data Engineer @ **Moody's** (Staff-level IC) — multi-domain Medallion platforms on Databricks (AWS), with CI/CD patterns standardized across squads
 - 🔭 **Focus:** Python, SQL, PySpark · Databricks (Delta Lake, Unity Catalog) · dbt · Airflow (MWAA) · Terraform · Kimball modeling · Microsoft Fabric / OneLake
 - 🤖 **GenAI on the Lakehouse:** a governed RAG platform over SEC filings: Auto Loader, Change Data Feed-driven Bedrock embeddings, hybrid Vector Search, RBAC filtering, MLflow evaluation
-- 🎯 **Where I'm headed:** hands-on Staff/Principal Data & AI Platform Engineer
+- 🎯 **Open to:** hands-on Staff and Principal Data Engineer roles — let's talk on [LinkedIn](https://www.linkedin.com/in/kamalakarpeta/)
 - 🎓 B.Tech CSE (JNTU Anantapur) · MBA Finance (Sri Venkateswara University)
 - 📍 Bangalore, India · 📚 perpetual learner
 
