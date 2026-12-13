@@ -2,26 +2,25 @@
 
 # Hi, I'm Kamalakar 👋
 
-### Hands-on Staff Data Engineer · Data & AI Platform Engineering — Databricks · Microsoft Fabric · Unity Catalog
+### Staff Data Engineer — Modern Data Stack (Databricks · dbt · Airflow)
 
-I build and own **governed lakehouse platforms** — the standards an engineering org builds
-on — that turn raw enterprise data into trusted products for analysts, data scientists, and
-BI consumers. 12+ years across the stack, from hand-rolled Python/SQL pricing pipelines to
-medallion lakehouses on Databricks and Microsoft Fabric — and, most recently, my first
-GenAI/RAG proof-of-concept on top.
+12+ years on financial data platforms at Moody's, FactSet, Franklin Templeton and S&P Global,
+from SQL reconciliation and Python/SQL pipelines to production Lakehouses. For the last 4+ years
+I've run **Databricks (AWS)** platforms: Medallion and Kimball models, **dbt**, **Airflow (MWAA)**,
+Terraform-driven CI/CD, and keyless cross-cloud access between AWS S3 and Microsoft Fabric.
 
-- 🏗️ **Currently:** Assistant Director, Data Engineering @ **Moody's** (Staff-level IC) — technical lead & standards owner for the Databricks + Microsoft Fabric lakehouse platform; design & CI/CD patterns reused across squads
-- 🔭 **Focus:** Databricks (Delta Lake, Unity Catalog, PySpark at scale), Microsoft Fabric / OneLake, medallion architecture, data quality, governance & FinOps
-- 🤖 **Exploring:** GenAI on the data platform — built the team's first RAG POC on Mosaic AI Vector Search; extending into AI/ML platform engineering (feature stores, model serving, MLOps)
+- 🏗️ **Currently:** Assistant Director, Data Engineer @ **Moody's** (Staff-level IC) — multi-domain Medallion platforms on Databricks (AWS), with CI/CD patterns standardized across squads
+- 🔭 **Focus:** Python, SQL, PySpark · Databricks (Delta Lake, Unity Catalog) · dbt · Airflow (MWAA) · Terraform · Kimball modeling · Microsoft Fabric / OneLake
+- 🤖 **GenAI on the Lakehouse:** a governed RAG platform over SEC filings: Auto Loader, Change Data Feed-driven Bedrock embeddings, hybrid Vector Search, RBAC filtering, MLflow evaluation
 - 🎯 **Where I'm headed:** hands-on Staff/Principal Data & AI Platform Engineer
 - 🎓 B.Tech CSE (JNTU Anantapur) · MBA Finance (Sri Venkateswara University)
 - 📍 Bangalore, India · 📚 perpetual learner
 
 ---
 
-## 🚀 Featured work — a Data & AI Platform Engineer's journey
+## 🚀 Featured work — the path to Staff Data Engineer
 
-A progressive portfolio, from early Python/SQL pipelines to today's Databricks & Microsoft Fabric lakehouse platforms — and a first GenAI/RAG proof-of-concept:
+A progressive portfolio, from early Python/SQL pipelines to today's Databricks & Microsoft Fabric lakehouse platforms — and a governed GenAI/RAG platform:
 
 | Year | Project | Stack |
 | ---- | ------- | ----- |
